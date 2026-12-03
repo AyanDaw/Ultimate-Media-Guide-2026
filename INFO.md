@@ -1,4 +1,4 @@
-# Ultimate Media Piracy Guide (2026)
+# Ultimate Media Guide (2026)
 
 
 <details>
