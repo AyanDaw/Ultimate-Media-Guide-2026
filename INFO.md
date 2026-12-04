@@ -9,6 +9,7 @@ This guide is intended for educational purposes only. I am not responsible for b
 
 ## Table of Contents
  - [1. Foundational Terminology](#foundational-terminology)
+ - [2. Movie RELease Formats](#movie-release-formats)
 
 ## Foundational Terminology
 
@@ -47,6 +48,76 @@ _<center>Poor deinterlacing</center>_
 
 ![Aspect Ratio DAR](/assets/aspectratio2.png)
 
+
+## Movie RELease Formats
+
+1. Pre-Release:
+
+    * Workprint (WP): A leaked, unfinished cut of a film. Usually rough editing, placeholder effects, and original production sound are present (if applicable); often lacking opening titles and complete color grading. Used to be generated on non-linear editing systems using telecined footage from the original film reels. It will lack final ADR (Automated Dialogue Replacement) and may have watermarks for indexing specific frames/timecodes. Sometimes, there'd be rare leaks of material that hadn't even been assembled into a coherent timeline yet, usually just raw dailies or unedited B-roll; this is known as Pre-Workprint (PWP).
+
+    * Screener (SCR): A pre-release DVD/BD that is sent to movie reviewers and executives. It has a watermark/message overlayed that indicates the preview nature of the disc; or even unique identifying marks. Scenes are sometimes displayed in B&W (black and white). Often distributed during Award Season. Nowaday's the industry is shifting to secure streaming portals, leading to the 'WEB-SCR' format.
+
+    * Region 5 (R5): This is an older relic (maybe 00s / early 10s period). Due to heavy bottlegging in Region 5 (Russia, Africa, parts of Asia), studios would release very crude DVDs virtually straight off of telecine for them - weeks before the official Western release. Release groups would sync the HQ R5 video with English audio from the theatre, this would be distinguished with the tag 'R5.LiNE'. Color correction would be lacking, the picture would be often be very noisy. The Warez Scene tagged these as screeners prior to the introduction of the tag by the group 'DREAMLiGHT'.
+
+2. Theatre-Capture Formats
+
+    * CAMRip: Usually recorded in the movie theatre itself using a camcorder or phone. You can anticipate camera shakes, background noise from the audience, and poor framing. The audio is simply captured from the camera/phone's built-in microphone. Expect the crinkling of candy wrappers along the film's slightly-delayed soundtrack XD. Might be your only option if it is a film that has only just been released. If not recorded dead-centre, you will find the picture appears angled (keystone effect), and it may be subjected to lossy cropping in order to prevent people from coming into view. Similarly to R5, if direct theatre audio is muxed in (perhaps from a jack in the theater seat), you will get 'CAM.LiNE' or an LD tag.
+
+    * HDCAM: A theatre-capture source that has been 'touched up' a little using enhancement software (video and/or audio), may appear muddy due to this excessive DNR/sharpening, or just from a HQ camera.
+
+    * TeleSync (TS/PDVD): It is essentially a CAMRip but with a mounted camera; on a tripod on the cinema aisle, or in the projection booth. The audio is captured directly from the sound output. Expect a steadier image and actually synchronized sound. As for PDVD (Pre-DVD), bootleggers (particularly in Asian markets) would take a TS and and press it onto a DVD with rudimentary menus, then sell on the street - the ripped result from others is PDVD.
+
+    * Asian-Sub: Anyone who watches early CAMRips will be familiar with the Asian theatre captures, which often have hardcoded subtitles, moving watermarks, fullscreen adverts... These are releases which originate from bootleg rings sponsored by illicit online casinos (I can recall 1XBET, don't know about today).
+
+3. Web-Based Rips:
+
+    * WEBRip: This is ripped from a DRM streaming service (like Netflix, Prime, etc), then re-encoded - expect noticeable compression artifacts. If it is a case of a poorly-done screen recording (WEB Cap), you could see dropped-frames and washed-out colors.
+
+    * WEB-DL (or WEB): A direct 1:1 download of the video & audio streams - usually remuxed into an MKV container.
+
+    I am including some common network tags later on, but I will briefly say: Not all WEB-DLs are alike, you cannot expect the same consistency as Blu-Ray, in terms of bitrate. I have found that ATVP (Apple TV+) and AMZN (Amazon) are top-notch, while NF (Netflix) and DSNP (Disney+) are slightly worse.
+
+4. Broadcast Rips:
+
+    * TVRip: Captured from an analog capture card via coaxial cable/antenna. This is a legacy format, today is Digital TV, but you may find use for it in terms of older TV broadcasts. This includes digital source with intermediate analog conversion.
+
+    * SATRip: A digital Rip captured from digital satellite broadcast (DVB-S), a Standard Definition picture.
+
+    * PDTV (Pure Digital TV): A rip captured via digital methods from the original stream (not HDMI or other decoded output). Capturing the raw DVB-T or DVB-C stream directly using a PCI TV tuner card in a computer.
+
+    * HDTV: Captured source from a HD broadcast stream, exceeds DVD quality.
+
+    Network logos and adverts are visible (unless edited out by releaser).
+
+5. Analog media 'rips': Captured from the analog format and converted to a digital format. The most common options by far are VHS and LaserDisc (LD) captures, might come across Betamax. To keep it simple, digital means storage of discrete 1s and 0s, while analog stores info as a continuous physical signal - these are magnetic variations on VHS tape, and microscopic pits on a LaserDisc. This has a number of implications... You won't see compression artifacts like blocking (if watching straight from source or high bitrate capture), and the playback quality is heavily dependent on the quality of the player (unlike DVD or BD), a dirty tape head in a VCR (videocassete recorder) introduces artifacts. This means that for some archivists, it really is worth getting the best player out there to achieve signal transparency. The traditional method for 'ripping' is a digital capture card behind the player, but today many use [VHS-decode](https://github.com/oyvindln/vhs-decode/) and [LD-decode](https://github.com/happycube/ld-decode) to capture the raw, unfiltered radio frequency signals straight off the tape or disc, decode to lossless FFV1, then transcode to a releasable lossy format. Generally expect a soft image with artifacts depending on the state (tracking lines, color bleeding...) and audio hiss. May be your only choice for certain old niche/obscure films or downright unpopular films that never got rescanned for a DVD/Blu-Ray release; or if the open-matte 'cut' of the film was only released on that format (not uncommon). In relation to LDs, a technology called MUSE exists, one of the oldest HD formats (1035i in the 90s!), no time to get into it here, but feel free to look up clips. D-VHS is also worth a passing remark, although it is a digital format; I believe LTT has a video on it.
+
+6. Video CD (VCD): A primitive digital format stored on compact disc (CD), prior to adoption of DVD. This was a much bigger phenomenon in Asia than the West, due to cheap players and resilience to humidity. Used the MPEG-1 video format, MP2 audio format, and around VHS-equivalent resolution. The bitrate was just over 1 mbps, so the compression artifacts were quite abysmal, but color seperation was better compared to VHS and it was a progressive format. Feature-length films often had to be split across multiple discs. XVCD / KVCD was the community's emulation of it, and releasers would use techniques like custom quantization matricies (discussed later) to push the MPEG limits for single/dual CD-R. Ripping the retail VCDs was done with software like VCDGear to deal with .DAT files in the MPEGAV folder and produce a .mpg file. SVCD (super-VCD) used MPEG-2 with a squarish 480p/576p resolution and support for multiple tracks.
+
+7. Digital Versatile Disc (DVD): This is essentially the most ubiquitous format out there. As the name suggests, it stores data digitally, meaning that it can be remuxed 1:1 from the disc and DVDs can be written to (burned). Usually uses the MPEG-2 format with SD resolution, although there exists MPEG-1 compatibility for the purposes of transferring Asian VCD materials. The format has programming support, meaning interactive menus for selection of audio or bonus material can (and certainly do) exist. DVD5 is a single layer disc, with up to 4.7GB capacity, while DVD9 is dual-layer with a capacity of 8.5GB. Sony released a premium lineup of DVDs called "Superbit", which sacrificed special features and nice menus in favour of superior video & audio. It can be either interlaced or progressive. Generally, the best viewing experience for DVD will be on a CRT display over a modern panel, for various reasons.
+
+    * DVDRip: A re-encoded rip of a retail DVD, becomes progressive. These were very popular back in the day and often compressed with early MPEG-4 codecs to fit into a CD (700mb, or dual CD 1.4G).
+
+    * DVD-Remux: A 1:1 extraction of the movie itself from the disc, but with menus, bonus features, and alternate languages stripped out, repackaged into an MKV container.
+
+    * DVD-R (or ISO): A complete copy of the DVD structure, including the menus and extras. This will either be distributed as an ISO image (like a DVD clone file), or a VIDEO_TS folder, which contains .VOB .BUP .IFO files. Same name even for DVD+R, which is a format that came out a few years after -R with things like better tracking and error-correction system.
+
+    * Telecine (TC): Essentially a film print capture from the analog reel to a digital format. The quality often comparable to that of a DVD (as it follows the same process to digitize film to DVD), but there are often frame instability and color issues.
+
+    A few movies were released on HD-DVD as their last format, so I'll briefly cover it too. HD-DVD (HD is for HighDensity) was Toshiba's failed competitor to Blu-ray. One major reason was the lower capacity (30gb dual-layer) comapred to Blu-ray. The Xbox 360 notably had a official HD-DVD addon. Despite the failure, it was superior in some ways in terms of programming, as it used Microsoft's lightweight and easy HDi format instead of the bulky BD-J. Like DVDs and BDs, these can be remuxed 1:1, extracted from the HVDVD_TS folder, wherein the .EVO files are the video.
+
+8. Blu-Ray Disc (BD): The most popular HD/UHD home media format. It can likewise be remuxed and burned, although there are notable variations in terms of design between ordinary BD and UHD-BD, which are elaborated on in the disc authoring section. A Blu-Ray rip of the same bitrate as the respective DVD rip will almost always look nicer due to superior source material for the encoder to work with; the most common caveat is when the colors are effed with in the BD, then people end up transferring the DVD colors onto the BD video, but that's a whole seperate discussion! You get an enormous range of sizes with BD, from m-720p (~2GB) all the way up to 4K remux (can exceed 100GB). BD supports AVC, VC1, and even MPEG-2 formats - UHD-BD supports HEVC; these will all be elaborated on in due course. Set ranges from 480i (yes, interlaced) to 2160p are supported. The Blu-ray standard introduced BD-J (Java) as a programming option, which lead to many cool features being introduced, although this is now [trending downwards](/extra/trendingdownwards.md). BD comes as single-layer of 25 GB or dual-layer of 25GB each (50GB), while UHD comes as dual-layer of 25GB (BD-50), dual-layer of 33GB (BD-66), and triple-layer of 33GB (BD-100).
+
+    * BDRip: A re-encoded rip from a retail Blu-Ray disc.
+
+    * BRRip: A re-encoded BDRip. Rare these days, but were historically used for the CD sizes with a codec like XViD, similar to DVDRip.
+
+    * BDRemux: No compression from the BD in terms of video or audio, 1:1. No menus.
+
+    * (COMPLETE.)BLURAY: A complete copy of the structure, including menus and extras. Can also be an ISO image, or a BDMV folder, the videos are kept as M2TS files.
+
+    * BD5/BD9: Referring to Blu-ray structures stored on a DVD disc, DVD-5 and DVD-9 respectively. Allowing for superior AVC compression whilst utilising low cost legacy media.
+
+    Web is generally not up to the same standard compared to Blu-ray, with even ordinary Blu-ray often beating out 4K streams; although certainly there are even modern low-bitrate MPEG-2 BDs today that aren't up to par. With two notable exceptions: Sony Bravia Core (tagged BCORE) & Kaleidescape. BCORE can push up to 80mbps on certain titles, compared to the max of 40mbps on Blu-ray and ordinary 4K web sometimes at 15mbps lows. It can even be indistinguishable compared to certain UHD-BDs. Kaleidescape is based on the idea that you download from a catalog, then watch; the movies provided can have their own superior encodes compared to UHD-BD, from the studio masters themselves - though I am not aware of any Kaleidescape rips.
 ---
 
 **Credits:** [u/TheQuranicMumin](https://www.reddit.com/user/TheQuranicMumin/)
